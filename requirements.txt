@@ -1,2 +1,2 @@
-edge-tts==6.1.15
+edge-tts==7.2.7
 python-vlc==3.0.21203
